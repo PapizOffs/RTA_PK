@@ -1,0 +1,170 @@
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "DraftKings", "delta_p_a": 0.1329, "timestamp": "2026-05-20T20:36:52.739493"}
+{"anomaly_type": "steam_move", "fight_id": "F06", "delta_p_a": 0.0827, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:37:23.818599"}
+{"anomaly_type": "steam_move", "fight_id": "F01", "delta_p_a": -0.0605, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:38:35.276997"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:38:44.319488"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": -0.0968, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:38:48.330260"}
+{"anomaly_type": "sharp_move", "fight_id": "F04", "bookmaker": "DraftKings", "delta_p_a": -0.1929, "timestamp": "2026-05-20T20:39:19.456283"}
+{"anomaly_type": "steam_move", "fight_id": "F06", "delta_p_a": -0.0756, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:39:22.480544"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": 0.081, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:39:26.486549"}
+{"anomaly_type": "steam_move", "fight_id": "F08", "delta_p_a": 0.0719, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:39:36.636207"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:39:46.677193"}
+{"anomaly_type": "steam_move", "fight_id": "F07", "delta_p_a": -0.0606, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:39:51.696365"}
+{"anomaly_type": "volume_spike", "fight_id": "F01", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:40:00.728216"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:40:27.805014"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "FanDuel", "delta_p_a": -0.1975, "timestamp": "2026-05-20T20:40:36.849803"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": 0.0618, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:40:40.888112"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:40:46.984293"}
+{"anomaly_type": "volume_spike", "fight_id": "F09", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:41:04.040605"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:41:11.083596"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "FanDuel", "delta_p_a": 0.1708, "timestamp": "2026-05-20T20:41:13.089672"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:41:28.139592"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": -0.0751, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:41:39.232422"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "Pinnacle", "delta_p_a": -0.1479, "timestamp": "2026-05-20T20:42:05.381319"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "FanDuel", "delta_p_a": 0.1868, "timestamp": "2026-05-20T20:42:19.498216"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:42:23.534982"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:42:42.752295"}
+{"anomaly_type": "volume_spike", "fight_id": "F01", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:42:56.840509"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:43:36.005643"}
+{"anomaly_type": "steam_move", "fight_id": "F09", "delta_p_a": 0.0734, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:43:38.024362"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": -0.0983, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:43:43.036353"}
+{"anomaly_type": "sharp_move", "fight_id": "F02", "bookmaker": "Pinnacle", "delta_p_a": -0.1404, "timestamp": "2026-05-20T20:43:45.046645"}
+{"anomaly_type": "steam_move", "fight_id": "F10", "delta_p_a": -0.0622, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:43:46.050427"}
+{"anomaly_type": "volume_spike", "fight_id": "F04", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:43:49.057286"}
+{"anomaly_type": "sharp_move", "fight_id": "F05", "bookmaker": "DraftKings", "delta_p_a": 0.1326, "timestamp": "2026-05-20T20:43:52.071613"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:44:02.106436"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "BetMGM", "delta_p_a": 0.1633, "timestamp": "2026-05-20T20:44:22.187609"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:44:25.218553"}
+{"anomaly_type": "sharp_move", "fight_id": "F10", "bookmaker": "BetMGM", "delta_p_a": -0.141, "timestamp": "2026-05-20T20:44:43.323869"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": 0.0904, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:45:03.543948"}
+{"anomaly_type": "volume_spike", "fight_id": "F06", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:45:03.544665"}
+{"anomaly_type": "sharp_move", "fight_id": "F02", "bookmaker": "FanDuel", "delta_p_a": -0.1551, "timestamp": "2026-05-20T20:45:04.589601"}
+{"anomaly_type": "volume_spike", "fight_id": "F06", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:45:17.717527"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "BetMGM", "delta_p_a": 0.1548, "timestamp": "2026-05-20T20:45:25.783927"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:45:36.847181"}
+{"anomaly_type": "sharp_move", "fight_id": "F10", "bookmaker": "DraftKings", "delta_p_a": 0.1353, "timestamp": "2026-05-20T20:45:39.853215"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": -0.0923, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:45:47.866411"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "Pinnacle", "delta_p_a": -0.1724, "timestamp": "2026-05-20T20:45:52.881318"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "FanDuel", "delta_p_a": 0.1692, "timestamp": "2026-05-20T20:45:58.898155"}
+{"anomaly_type": "sharp_move", "fight_id": "F06", "bookmaker": "BetMGM", "delta_p_a": -0.1765, "timestamp": "2026-05-20T20:45:59.902321"}
+{"anomaly_type": "sharp_move", "fight_id": "F02", "bookmaker": "FanDuel", "delta_p_a": -0.1339, "timestamp": "2026-05-20T20:46:06.996177"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "Pinnacle", "delta_p_a": -0.1391, "timestamp": "2026-05-20T20:46:19.073712"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:46:54.300025"}
+{"anomaly_type": "volume_spike", "fight_id": "F03", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:47:01.326626"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "DraftKings", "delta_p_a": 0.1329, "timestamp": "2026-05-20T20:55:16.062430"}
+{"anomaly_type": "steam_move", "fight_id": "F06", "delta_p_a": 0.0827, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:55:47.317866"}
+{"anomaly_type": "steam_move", "fight_id": "F01", "delta_p_a": -0.0605, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:56:58.716391"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:57:07.791593"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": -0.0968, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:57:11.818224"}
+{"anomaly_type": "sharp_move", "fight_id": "F04", "bookmaker": "DraftKings", "delta_p_a": -0.1929, "timestamp": "2026-05-20T20:57:42.930985"}
+{"anomaly_type": "steam_move", "fight_id": "F06", "delta_p_a": -0.0756, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:57:45.949974"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": 0.081, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:57:50.079493"}
+{"anomaly_type": "steam_move", "fight_id": "F08", "delta_p_a": 0.0719, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:58:00.204358"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:58:10.411402"}
+{"anomaly_type": "steam_move", "fight_id": "F07", "delta_p_a": -0.0606, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:58:15.471386"}
+{"anomaly_type": "volume_spike", "fight_id": "F01", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:58:24.511247"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:58:51.703900"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "FanDuel", "delta_p_a": -0.1975, "timestamp": "2026-05-20T20:59:00.867265"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": 0.0618, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T20:59:04.896855"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:59:10.918390"}
+{"anomaly_type": "volume_spike", "fight_id": "F09", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:59:28.197540"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:59:35.379221"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "FanDuel", "delta_p_a": 0.1708, "timestamp": "2026-05-20T20:59:37.401805"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T20:59:52.589134"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": -0.0751, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:00:03.737665"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "Pinnacle", "delta_p_a": -0.1479, "timestamp": "2026-05-20T21:00:30.030233"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "FanDuel", "delta_p_a": 0.1868, "timestamp": "2026-05-20T21:00:44.066472"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:00:48.091790"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:01:07.209982"}
+{"anomaly_type": "volume_spike", "fight_id": "F01", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:01:21.261997"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:02:00.404847"}
+{"anomaly_type": "steam_move", "fight_id": "F09", "delta_p_a": 0.0734, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:02:02.410328"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": -0.0983, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:02:07.443306"}
+{"anomaly_type": "sharp_move", "fight_id": "F02", "bookmaker": "Pinnacle", "delta_p_a": -0.1404, "timestamp": "2026-05-20T21:02:09.456203"}
+{"anomaly_type": "steam_move", "fight_id": "F10", "delta_p_a": -0.0622, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:02:10.460041"}
+{"anomaly_type": "volume_spike", "fight_id": "F04", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:02:13.465300"}
+{"anomaly_type": "sharp_move", "fight_id": "F05", "bookmaker": "DraftKings", "delta_p_a": 0.1326, "timestamp": "2026-05-20T21:02:16.475145"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:02:26.513191"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "BetMGM", "delta_p_a": 0.1633, "timestamp": "2026-05-20T21:02:46.609466"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:02:49.633709"}
+{"anomaly_type": "sharp_move", "fight_id": "F10", "bookmaker": "BetMGM", "delta_p_a": -0.141, "timestamp": "2026-05-20T21:03:07.748905"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": 0.0904, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:03:27.907705"}
+{"anomaly_type": "volume_spike", "fight_id": "F06", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:03:27.907840"}
+{"anomaly_type": "sharp_move", "fight_id": "F02", "bookmaker": "FanDuel", "delta_p_a": -0.1551, "timestamp": "2026-05-20T21:03:28.923729"}
+{"anomaly_type": "volume_spike", "fight_id": "F06", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:03:42.013423"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "BetMGM", "delta_p_a": 0.1548, "timestamp": "2026-05-20T21:03:50.073034"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:04:01.223444"}
+{"anomaly_type": "sharp_move", "fight_id": "F10", "bookmaker": "DraftKings", "delta_p_a": 0.1353, "timestamp": "2026-05-20T21:04:04.235803"}
+{"anomaly_type": "steam_move", "fight_id": "F05", "delta_p_a": -0.0923, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:04:12.447855"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "Pinnacle", "delta_p_a": -0.1724, "timestamp": "2026-05-20T21:04:17.514544"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "FanDuel", "delta_p_a": 0.1692, "timestamp": "2026-05-20T21:04:23.535642"}
+{"anomaly_type": "sharp_move", "fight_id": "F06", "bookmaker": "BetMGM", "delta_p_a": -0.1765, "timestamp": "2026-05-20T21:04:24.547194"}
+{"anomaly_type": "sharp_move", "fight_id": "F02", "bookmaker": "FanDuel", "delta_p_a": -0.1339, "timestamp": "2026-05-20T21:04:31.582639"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "Pinnacle", "delta_p_a": -0.1391, "timestamp": "2026-05-20T21:04:43.673822"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:05:19.069819"}
+{"anomaly_type": "volume_spike", "fight_id": "F03", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:05:26.216589"}
+{"anomaly_type": "sharp_move", "fight_id": "F06", "bookmaker": "Pinnacle", "delta_p_a": 0.1624, "timestamp": "2026-05-20T21:05:38.427913"}
+{"anomaly_type": "steam_move", "fight_id": "F02", "delta_p_a": 0.0938, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:05:41.433786"}
+{"anomaly_type": "volume_spike", "fight_id": "F09", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:05:41.433824"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "FanDuel", "delta_p_a": 0.1824, "timestamp": "2026-05-20T21:05:45.450150"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "Pinnacle", "delta_p_a": 0.1321, "timestamp": "2026-05-20T21:06:06.796605"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:06:34.075241"}
+{"anomaly_type": "volume_spike", "fight_id": "F08", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:06:43.108181"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:06:51.126160"}
+{"anomaly_type": "steam_move", "fight_id": "F04", "delta_p_a": -0.0809, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:07:02.162428"}
+{"anomaly_type": "volume_spike", "fight_id": "F03", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:07:03.167854"}
+{"anomaly_type": "volume_spike", "fight_id": "F04", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:07:13.186427"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "DraftKings", "delta_p_a": 0.1589, "timestamp": "2026-05-20T21:07:26.236427"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:07:49.438072"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "DraftKings", "delta_p_a": 0.1508, "timestamp": "2026-05-20T21:07:59.471003"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "DraftKings", "delta_p_a": 0.1262, "timestamp": "2026-05-20T21:08:07.520076"}
+{"anomaly_type": "volume_spike", "fight_id": "F09", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:08:13.604659"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "FanDuel", "delta_p_a": 0.1227, "timestamp": "2026-05-20T21:08:23.742772"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "FanDuel", "delta_p_a": -0.1395, "timestamp": "2026-05-20T21:08:31.778745"}
+{"anomaly_type": "steam_move", "fight_id": "F04", "delta_p_a": -0.075, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:08:37.826445"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:08:37.826465"}
+{"anomaly_type": "sharp_move", "fight_id": "F04", "bookmaker": "FanDuel", "delta_p_a": 0.1383, "timestamp": "2026-05-20T21:08:43.851435"}
+{"anomaly_type": "volume_spike", "fight_id": "F07", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:08:45.868886"}
+{"anomaly_type": "steam_move", "fight_id": "F07", "delta_p_a": -0.0846, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:08:57.939451"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:09:08.974833"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "FanDuel", "delta_p_a": 0.1962, "timestamp": "2026-05-20T21:09:12.989116"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "BetMGM", "delta_p_a": -0.164, "timestamp": "2026-05-20T21:09:20.007632"}
+{"anomaly_type": "volume_spike", "fight_id": "F04", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:09:32.049208"}
+{"anomaly_type": "sharp_move", "fight_id": "F10", "bookmaker": "DraftKings", "delta_p_a": -0.1727, "timestamp": "2026-05-20T21:09:42.097426"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "FanDuel", "delta_p_a": 0.1483, "timestamp": "2026-05-20T21:10:10.223535"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "FanDuel", "delta_p_a": 0.1403, "timestamp": "2026-05-20T21:10:49.519261"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:11:17.640761"}
+{"anomaly_type": "sharp_move", "fight_id": "F08", "bookmaker": "FanDuel", "delta_p_a": 0.1925, "timestamp": "2026-05-20T21:11:18.642332"}
+{"anomaly_type": "steam_move", "fight_id": "F07", "delta_p_a": -0.0743, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:11:33.682771"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "FanDuel", "delta_p_a": -0.1754, "timestamp": "2026-05-20T21:11:45.755997"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "DraftKings", "delta_p_a": 0.1206, "timestamp": "2026-05-20T21:11:46.771748"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "DraftKings", "delta_p_a": -0.1369, "timestamp": "2026-05-20T21:12:01.837771"}
+{"anomaly_type": "steam_move", "fight_id": "F03", "delta_p_a": 0.066, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:12:39.935211"}
+{"anomaly_type": "steam_move", "fight_id": "F04", "delta_p_a": 0.0996, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:12:57.978188"}
+{"anomaly_type": "volume_spike", "fight_id": "F05", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:13:00.987145"}
+{"anomaly_type": "volume_spike", "fight_id": "F04", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:13:04.034167"}
+{"anomaly_type": "sharp_move", "fight_id": "F06", "bookmaker": "BetMGM", "delta_p_a": 0.1979, "timestamp": "2026-05-20T21:13:27.224171"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:13:33.263426"}
+{"anomaly_type": "volume_spike", "fight_id": "F10", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:13:43.313335"}
+{"anomaly_type": "volume_spike", "fight_id": "F09", "bookmaker": "Pinnacle", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:13:50.341937"}
+{"anomaly_type": "steam_move", "fight_id": "F07", "delta_p_a": 0.0965, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:13:55.676366"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:14:10.743339"}
+{"anomaly_type": "steam_move", "fight_id": "F06", "delta_p_a": -0.0935, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:14:18.991594"}
+{"anomaly_type": "sharp_move", "fight_id": "F08", "bookmaker": "FanDuel", "delta_p_a": -0.1441, "timestamp": "2026-05-20T21:14:26.059363"}
+{"anomaly_type": "steam_move", "fight_id": "F07", "delta_p_a": 0.0697, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:14:40.116917"}
+{"anomaly_type": "steam_move", "fight_id": "F03", "delta_p_a": 0.0876, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:14:46.134298"}
+{"anomaly_type": "sharp_move", "fight_id": "F09", "bookmaker": "BetMGM", "delta_p_a": 0.1535, "timestamp": "2026-05-20T21:14:49.144896"}
+{"anomaly_type": "steam_move", "fight_id": "F10", "delta_p_a": 0.0616, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:15:18.253128"}
+{"anomaly_type": "steam_move", "fight_id": "F08", "delta_p_a": 0.0956, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:15:38.308601"}
+{"anomaly_type": "steam_move", "fight_id": "F08", "delta_p_a": 0.0752, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:16:28.549368"}
+{"anomaly_type": "volume_spike", "fight_id": "F04", "bookmaker": "FanDuel", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:16:38.653126"}
+{"anomaly_type": "sharp_move", "fight_id": "F06", "bookmaker": "BetMGM", "delta_p_a": 0.1877, "timestamp": "2026-05-20T21:16:59.847852"}
+{"anomaly_type": "sharp_move", "fight_id": "F04", "bookmaker": "BetMGM", "delta_p_a": 0.1244, "timestamp": "2026-05-20T21:17:07.886849"}
+{"anomaly_type": "steam_move", "fight_id": "F10", "delta_p_a": -0.0764, "affected_bookmakers": ["DraftKings", "FanDuel", "BetMGM", "Pinnacle"], "timestamp": "2026-05-20T21:17:22.944994"}
+{"anomaly_type": "sharp_move", "fight_id": "F01", "bookmaker": "Pinnacle", "delta_p_a": -0.1395, "timestamp": "2026-05-20T21:17:32.988071"}
+{"anomaly_type": "sharp_move", "fight_id": "F03", "bookmaker": "Pinnacle", "delta_p_a": 0.1486, "timestamp": "2026-05-20T21:17:35.134662"}
+{"anomaly_type": "sharp_move", "fight_id": "F07", "bookmaker": "BetMGM", "delta_p_a": -0.1614, "timestamp": "2026-05-20T21:17:43.228483"}
+{"anomaly_type": "sharp_move", "fight_id": "F06", "bookmaker": "BetMGM", "delta_p_a": 0.1236, "timestamp": "2026-05-20T21:17:50.261189"}
+{"anomaly_type": "sharp_move", "fight_id": "F08", "bookmaker": "Pinnacle", "delta_p_a": 0.1414, "timestamp": "2026-05-20T21:18:18.480278"}
+{"anomaly_type": "volume_spike", "fight_id": "F01", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:18:18.480323"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "DraftKings", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:18:19.484137"}
+{"anomaly_type": "volume_spike", "fight_id": "F02", "bookmaker": "BetMGM", "spike_multiplier": 10.0, "spike_duration_ticks": 30, "timestamp": "2026-05-20T21:18:36.572890"}
