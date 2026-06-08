@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+rta_env/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+_SUCCESS
+
+# Modele ML
+*.pkl
+!batch/example_model.pkl  # przykładowy model trzymamy w repo
+
+# Dane
+data/ground_truth.jsonl
+data/raw/
+data/processed/
+
+# Środowisko
+.env
+.DS_Store
+
+# Edytory
+.vscode/
+.idea/
+*.swp
